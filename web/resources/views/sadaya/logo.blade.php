@@ -1,0 +1,1 @@
+<svg class="sadaya-logo" viewBox="0 0 44 48" aria-hidden="true"><path fill="#e2f4df" d="M36 2C30 15 8 10 5 28c-1 5 1 11 4 14C11 25 31 24 36 2Z"/><path fill="#71b98a" d="M38 18C22 20 13 29 8 46c19-3 30-13 30-28Z"/><path fill="#c1d984" d="M8 43C-2 35 1 23 12 18c-5 9-5 17-4 25Z"/></svg>

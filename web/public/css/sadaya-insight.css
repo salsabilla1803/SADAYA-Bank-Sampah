@@ -1,0 +1,300 @@
+
+/* =========================================
+   SADAYA SMART INSIGHT
+   Emerald Green & Teal Design
+   ========================================= */
+
+.sadaya-insight {
+    color: #243d37;
+}
+
+.si-hero {
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 16px;
+    background: linear-gradient(
+        120deg,
+        #07594f,
+        #087d70
+    );
+    color: #fff;
+}
+
+.si-hero h1 {
+    margin: 12px 0 8px;
+    color: #fff;
+    font-size: 26px;
+}
+
+.si-hero p {
+    margin: 0;
+    color: #dcefe9;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.si-tag {
+    display: inline-block;
+    background: rgba(255,255,255,.15);
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: .5px;
+}
+
+.si-filter {
+    background: #fff;
+    border: 1px solid #dce9e4;
+    border-radius: 13px;
+    padding: 18px;
+    margin-bottom: 20px;
+}
+
+.si-filter-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr 1fr auto;
+    gap: 12px;
+    align-items: end;
+}
+
+.si-filter label {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.si-filter input,
+.si-filter select {
+    box-sizing: border-box;
+    width: 100%;
+    border: 1px solid #d2e0da;
+    padding: 10px;
+    margin-top: 5px;
+    background: #fff;
+    border-radius: 8px;
+    color: #243d37;
+    font-family: inherit;
+}
+
+.si-filter button {
+    padding: 11px 18px;
+    border: 0;
+    border-radius: 8px;
+    background: #087d70;
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.si-metrics {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 15px;
+    margin-bottom: 24px;
+}
+
+.si-metric {
+    padding: 18px;
+    border-radius: 13px;
+    border: 1px solid #dce9e4;
+    background: #fff;
+    min-width: 0;
+}
+
+.si-metric small {
+    color: #64748b;
+    font-size: 12px;
+}
+
+.si-metric strong {
+    display: block;
+    color: #07594f;
+    font-size: 23px;
+    margin-top: 10px;
+    overflow-wrap: anywhere;
+}
+
+.si-section-title {
+    font-size: 20px;
+    margin: 22px 0 5px;
+    color: #243d37;
+}
+
+.si-description {
+    margin: 0 0 16px;
+    font-size: 13px;
+    color: #64748b;
+    line-height: 1.6;
+}
+
+.si-cards {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.si-card {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #dce9e4;
+    border-radius: 14px;
+    background: #fff;
+    padding: 20px;
+    min-width: 0;
+}
+
+.si-card h3 {
+    color: #243d37;
+    font-size: 16px;
+    margin: 10px 0;
+}
+
+.si-value {
+    font-size: 26px;
+    color: #07594f;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+}
+
+.si-card p {
+    color: #64748b;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.si-status {
+    display: inline-block;
+    align-self: flex-start;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 10px;
+    font-weight: 600;
+}
+
+.si-status.info {
+    background: #e8f1fb;
+    color: #164e80;
+}
+
+.si-status.warning {
+    background: #fff4dc;
+    color: #854d0e;
+}
+
+.si-status.positive {
+    background: #e1f3e9;
+    color: #166534;
+}
+
+.si-recommendation {
+    margin-top: auto;
+    padding: 14px;
+    border-radius: 9px;
+    background: #f1f7f4;
+    border-left: 3px solid #087d70;
+    color: #315d50;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.si-recommendation strong {
+    display: block;
+    margin-bottom: 4px;
+    color: #07594f;
+}
+
+.si-notice {
+    background: #e8f1fb;
+    color: #164e80;
+    padding: 14px 16px;
+    border-radius: 9px;
+    margin-bottom: 18px;
+    line-height: 1.7;
+    font-size: 13px;
+}
+
+.si-notice.warning {
+    background: #fff4dc;
+    color: #854d0e;
+}
+
+.si-method {
+    margin-top: 22px;
+    border-radius: 13px;
+    padding: 20px;
+    background: #fff;
+    border: 1px solid #dce9e4;
+}
+
+.si-method h3 {
+    color: #07594f;
+    margin-top: 0;
+}
+
+.si-method p {
+    font-size: 13px;
+    line-height: 1.8;
+    color: #64748b;
+}
+
+.si-actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 15px;
+}
+
+@media (max-width: 950px) {
+
+    .si-metrics {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .si-filter-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+
+    .si-hero {
+        padding: 18px;
+    }
+
+    .si-hero h1 {
+        font-size: 22px;
+    }
+
+    .si-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .si-metrics {
+        gap: 10px;
+    }
+
+    .si-metric {
+        padding: 13px;
+    }
+
+    .si-metric strong {
+        font-size: 19px;
+    }
+
+    .si-card {
+        padding: 16px;
+    }
+
+    .si-value {
+        font-size: 23px;
+    }
+
+    .si-filter-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .si-filter button {
+        width: 100%;
+    }
+}

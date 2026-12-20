@@ -1,0 +1,196 @@
+
+/* SADAYA AI Classification */
+
+.sadaya-ai-card {
+    margin: 14px 0;
+    padding: 16px;
+    background: #f4faf7;
+    border: 1px solid #cce4dd;
+    border-radius: 12px;
+    box-sizing: border-box;
+    font-family: inherit;
+}
+
+.sadaya-ai-heading {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+    color: #07594f;
+}
+
+.sadaya-ai-heading strong {
+    display: block;
+    font-size: 15px;
+}
+
+.sadaya-ai-heading small {
+    display: block;
+    color: #64748b;
+    font-size: 11px;
+}
+
+.sadaya-ai-badge {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 38px;
+    height: 38px;
+    flex-shrink: 0;
+    background: #087d70;
+    color: #fff;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.sadaya-ai-description {
+    font-size: 13px;
+    color: #64748b;
+    line-height: 1.6;
+    margin: 0 0 12px;
+}
+
+.sadaya-ai-button {
+    width: 100%;
+    background: #087d70;
+    border: 0;
+    border-radius: 8px;
+    padding: 11px 14px;
+    color: #fff;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.sadaya-ai-button:hover {
+    background: #07594f;
+}
+
+.sadaya-ai-button:disabled {
+    opacity: .6;
+    cursor: not-allowed;
+}
+
+.sadaya-ai-result {
+    background: #fff;
+    border: 1px solid #dce9e4;
+    border-radius: 10px;
+    padding: 14px;
+    margin-top: 12px;
+}
+
+.sadaya-ai-card [hidden] {
+    display: none !important;
+}
+
+.sadaya-ai-result small {
+    color: #64748b;
+    font-size: 12px;
+}
+
+.sadaya-ai-category {
+    display: block;
+    color: #07594f;
+    font-size: 24px;
+    text-transform: capitalize;
+    margin: 5px 0 12px;
+}
+
+.sadaya-ai-score {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    font-size: 13px;
+    color: #475569;
+    margin-bottom: 7px;
+}
+
+.sadaya-ai-progress {
+    width: 100%;
+    height: 8px;
+    border-radius: 20px;
+    background: #dcebe5;
+    overflow: hidden;
+    margin-bottom: 12px;
+}
+
+.sadaya-ai-progress div {
+    width: 0%;
+    height: 100%;
+    background: #087d70;
+    border-radius: 20px;
+    transition: width .3s;
+}
+
+.sadaya-ai-alternatives {
+    padding-left: 18px;
+    font-size: 12px;
+    color: #64748b;
+    line-height: 1.8;
+}
+
+.sadaya-ai-apply {
+    width: 100%;
+    background: #fff;
+    border: 1px solid #087d70;
+    border-radius: 8px;
+    padding: 10px;
+    color: #087d70;
+    font-size: 13px;
+    font-family: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.sadaya-ai-apply:hover {
+    background: #e3f4ee;
+}
+
+.sadaya-ai-message {
+    margin-top: 12px;
+    padding: 11px;
+    border-radius: 8px;
+    line-height: 1.6;
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+
+.sadaya-ai-message.info {
+    background: #e8f1fb;
+    color: #164e80;
+}
+
+.sadaya-ai-message.success {
+    background: #e1f3e9;
+    color: #166534;
+}
+
+.sadaya-ai-message.warning {
+    background: #fff4dc;
+    color: #854d0e;
+}
+
+.sadaya-ai-message.error {
+    background: #fef2f2;
+    color: #991b1b;
+}
+
+.sadaya-ai-note {
+    margin: 11px 0 0;
+    color: #64748b;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+@media (max-width: 600px) {
+
+    .sadaya-ai-card {
+        padding: 12px;
+    }
+
+    .sadaya-ai-category {
+        font-size: 21px;
+    }
+}

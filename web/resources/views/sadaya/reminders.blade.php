@@ -1,0 +1,3 @@
+@foreach(\App\Support\SadayaSchedule::reminders() as $reminder)
+<section class="card reminder-card"><div class="section-head"><div><strong>Pengingat pengumpulan — H-{{ $reminder->hari }}</strong><p>{{ $reminder->hari===0?'Pengumpulan berlangsung hari ini':($reminder->hari===1?'Pengumpulan dijadwalkan besok':'Pengumpulan dijadwalkan dalam 3 hari') }} · {{ \Carbon\Carbon::parse($reminder->tanggal)->format('d/m/Y') }} · {{ substr($reminder->jam_mulai??'',0,5) }} WIB</p><p class="muted">{{ $reminder->lokasi }}</p></div><a class="outline" href="{{ route('schedule') }}">Lihat jadwal</a></div></section>
+@endforeach

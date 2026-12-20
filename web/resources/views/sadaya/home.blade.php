@@ -1,0 +1,4 @@
+@extends('sadaya.layout')
+@section('content')
+<section class="hero"><span class="tag">Bank Sampah Kelurahan Made</span><h1>Kelola sampah, bangun lingkungan yang lebih baik.</h1><p>SADAYA membantu anggota dan pengurus mencatat pengumpulan sampah serta memantau riwayat dan informasi bank sampah.</p><a class="button" href="{{ route(!empty($user)?'dashboard':'login') }}">{{ !empty($user)?'Buka dashboard':'Masuk ke SADAYA' }}</a></section><section class="grid"><article class="card"><h2>Riwayat pengumpulan</h2><p>Pantau catatan setoran sebelumnya.</p></article><article class="card"><h2>Informasi jadwal</h2><p>Lihat jadwal pengumpulan yang tersedia.</p></article><article class="card"><h2>Analitik bank sampah</h2><p>Informasi historis untuk mendukung pengelolaan.</p></article></section>
+@endsection
