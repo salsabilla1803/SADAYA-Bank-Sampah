@@ -1,0 +1,68 @@
+# Konfigurasi rahasia
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Laravel
+vendor/
+node_modules/
+web/storage/logs/
+web/storage/app/
+web/public/storage
+web/bootstrap/cache/*.php
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Data penelitian pribadi
+data_raw/
+data_clean/
+data_sim/
+data_analysis/
+foto_bukti/
+dataset/
+
+# Model AI
+*.keras
+*.h5
+*.pth
+
+# Backup database dan arsip
+*.dump
+*.zip
+*.log
+
+# File sistem
+.DS_Store
+Thumbs.db
+
+# File cadangan coding
+*.bak
+*.before_*
+*.backup
+*.old
+
+# Dokumentasi yang berpotensi memuat data pribadi
+docs/Hasil query/
+docs/visualisasi/04_aktivitas_warga.png
+docs/visualisasi/08_outlier_nominal.png
+
+# Notebook kosong
+notebooks/01_eksplorasi.ipynb
+
+# Tunda publikasi notebook dan SQL sampai diperiksa
+notebooks/
+sql/
+web/sql/
+
+# File manifest dan seleksi dataset AI
+ai/*.csv
+
+# Izinkan ringkasan distribusi dataset
+!ai/distribusi_dataset_final.csv
